@@ -4,6 +4,7 @@ import os
 
 TEXT = 'Whisk a raw egg yolk with a spoon of chili crisp into the hot broth off the heat: it turns glossy and silky, clings to every noodle, and tastes like a noodle-bar bowl for pennies.'
 
+# The gate allows at most 180 characters including the final newline.
 assert len(TEXT) + 1 <= 180
 assert "\n" not in TEXT
 
